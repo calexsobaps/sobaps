@@ -173,8 +173,8 @@ include_once 'models/header.php';
             <div class="row">
                 <div class="col-lg-12 mb-4">
                     <div class="site-heading">
-                        <span class="site-title-tagline">Mot du Directeur Général par intérim</span>
-                        <h2 class="site-title">Dr Gedéon <span>MENSAH</span></h2>
+                        <span class="site-title-tagline">Mot de la Directrice Générale</span>
+                        <h2 class="site-title">Mme. Adjokè <span>AKINTAYO</span></h2>
                         <div class="heading-divider"></div>
                     </div>
                 </div>
@@ -184,7 +184,7 @@ include_once 'models/header.php';
                     <div class="blog-single-wrapper">
                         <div class="blog-single-content">
                             <div class="blog-thumb-img sb-cover sb-cover-top">
-                                <img src="./assets/img/team/de.png" alt="Dr Gedéon MENSAH, Directeur Général">
+                                <img src="./assets/img/DG_Modifier2.png" alt="Mme. Adjokè AKINTAYO, Directrice Générale">
                             </div>
                         </div>
                     </div>
@@ -206,7 +206,7 @@ include_once 'models/header.php';
                         Chers internautes et visiteurs, je vous invite à vous approprier tous les contours de ce site, qui vous permettra, entre autres, de découvrir l’actualité de la société, de connaître les avis d’appels d’offres, les informations sur les produits distribués ainsi que les opportunités que la société offre. N’hésitez pas à nous faire part de toutes vos préoccupations et observations à travers notre rubrique dédiée.
                         <br><br>
                         Ensemble, engageons-nous pour le renforcement et la résilience du système de santé au Bénin. <br>
-                        <h6 role="none" class="blockqoute-author">Dr Gedéon MENSAH</h6>
+                        <h6 role="none" class="blockqoute-author">Mme. Adjokè AKINTAYO</h6>
                     </blockquote>
                 </div>
             </div>

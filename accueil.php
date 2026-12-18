@@ -531,11 +531,11 @@ include_once 'function/mail.php';
                 <div class="col-lg-6">
                     <div class="choose-content">
                         <div class="site-heading">
-                            <span class="site-title-tagline text-white">Mot du Directeur Général par intérim</span>
-                            <h2 class="site-title text-white mb-10">Dr. Gedéon MENSAH</h2>
+                            <span class="site-title-tagline text-white">Mot de la Directrice Générale</span>
+                            <h2 class="site-title text-white mb-10">Mme. Adjokè AKINTAYO</h2>
                             <p class="text-white font-weight-bold mb-4 text-justify">
                                 Chers internautes et chers partenaires,<br>
-                                En ma qualité de Directeur Général de la Société Béninoise pour l’Approvisionnement en Produits de Santé (SoBAPS) S.A, je suis heureux de vous souhaiter, à l’occasion de ce 04 septembre 2024 marquant le quatrième anniversaire du démarrage des activités de votre société, la bienvenue sur notre site web, une vitrine qui se veut être une plateforme d’échanges et d’information. <br>
+                                En ma qualité de Directrice Générale de la Société Béninoise pour l’Approvisionnement en Produits de Santé (SoBAPS) S.A, je suis heureuse de vous souhaiter, à l’occasion de ce 04 septembre 2024 marquant le quatrième anniversaire du démarrage des activités de votre société, la bienvenue sur notre site web, une vitrine qui se veut être une plateforme d’échanges et d’information. <br>
                                 Créée par <b>décret n°2020-324 du 24 juin 2020</b>, la SoBAPS S.A est une société grossiste pharmaceutique publique qui a pour <strong>mission l’achat, le stockage et la distribution de produits de santé de qualité à un coût accessible aux populations</strong>.
                                 <br>Elle a aussi pour mandat d’appuyer les programmes nationaux de santé et autres partenaires techniques et financiers du secteur de la santé dans la gestion de leurs produits de santé. En reprenant les activités de la Centrale d’Achat des Médicaments Essentiels, dissoute à la faveur des réformes opérées par le Gouvernement dans le sous-secteur pharmaceutique, l’ambition de la SoBAPS S.A dépasse largement la distribution des médicaments essentiels à usage humain.
                                 <br>Elle intègre désormais à son objet social la distribution des médicaments vétérinaires, des produits chimiques et pharmaceutiques ainsi que des dispositifs médicaux, y compris les réactifs de laboratoire.
@@ -578,7 +578,7 @@ include_once 'function/mail.php';
                 <div class="col-12 mb-2">
                     <blockquote class="blockqoute sb-quote-lg text-justify">
                         La vision de la SoBAPS S.A est d’être, à l’horizon 2028, une société pharmaceutique de référence, bien gouvernée, résiliente et au rayonnement sous-régional assurant la disponibilité permanente des produits de santé de qualité et financièrement accessibles aux populations.
-                        <h6 role="none" class="blockqoute-author">Dr Gedéon MENSAH</h6>
+                        <h6 role="none" class="blockqoute-author">Mme. Adjokè AKINTAYO</h6>
                     </blockquote>
                 </div>
             </div>
@@ -636,7 +636,7 @@ include_once 'function/mail.php';
                 ["titre" => "Produits chimiques", "icon" => "fa-flask", "desc" => "Produits chimiques à usage pharmaceutique et de laboratoire, conformes aux exigences de qualité."],
                 ["titre" => "Produits de santé animale", "icon" => "fa-paw", "desc" => "Médicaments et produits vétérinaires pour la santé des élevages et des animaux."],
                 ["titre" => "Produits d’ostéosynthèse", "icon" => "fa-bone", "desc" => "Implants, plaques, vis et clous pour la chirurgie orthopédique et traumatologique."],
-                ["titre" => "Oxygène médical", "icon" => "fa-lungs", "desc" => "Oxygène à usage médical pour les établissements de santé.", "badge" => "By Biolynx"],
+                ["titre" => "Oxygène médical", "icon" => "fa-lungs", "desc" => "Oxygène à usage médical pour les établissements de santé." /*,"badge" => "By Biolynx"*/],
             );
             ?>
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 sb-sectors">
@@ -715,11 +715,11 @@ include_once 'function/mail.php';
             <div class="row justify-content-center sb-codir">
                 <div class="col-8 col-md-4 col-lg-3">
                     <div class="team-item sb-team-lead">
-                        <img src="./assets/img/team/de.png" alt="Dr. Gedéon MENSAH">
+                        <img src="./assets/img/DG_Modifier2.png" alt="Dr. Gedéon MENSAH">
                         <div class="team-content">
                             <div class="team-bio">
-                                <h3><a class="text-white" href="sobaps#directeur">Dr. Gedéon MENSAH</a></h3>
-                                <span>Directeur Général par intérim</span>
+                                <h3><a class="text-white" href="sobaps#directeur">Mme. Adjokè AKINTAYO</a></h3>
+                                <span>Directrice Générale</span>
                             </div>
                         </div>
                     </div>
@@ -767,8 +767,8 @@ include_once 'function/mail.php';
             </div>
             <?php
             $partenaires = array(
-                ["sigle" => "Ministère de la Santé", "nom" => "Ministère de la Santé - République du Bénin", "icon" => "fa-landmark", "logo" => "assets/img/partner/ministere-sante.png", "url" => "https://sante.gouv.bj/"],
-                ["sigle" => "ABMed", "nom" => "Agence Béninoise du Médicament et des autres produits de santé", "icon" => "fa-pills", "logo" => "assets/img/partner/abmed.png", "url" => "https://abmed.bj/"],
+                // ["sigle" => "Ministère de la Santé", "nom" => "Ministère de la Santé - République du Bénin", "icon" => "fa-landmark", "logo" => "assets/img/partner/ministere-sante.png", "url" => "https://sante.gouv.bj/"],
+                // ["sigle" => "ABMed", "nom" => "Agence Béninoise du Médicament et des autres produits de santé", "icon" => "fa-pills", "logo" => "assets/img/partner/abmed.png", "url" => "https://abmed.bj/"],
                 ["sigle" => "ANTS", "nom" => "Agence Nationale pour la Transfusion Sanguine", "icon" => "fa-droplet", "logo" => "assets/img/partner/ants.png", "url" => "https://antsbenin.org"],
                 ["sigle" => "CNHU-HKM", "nom" => "Centre National Hospitalier Universitaire Hubert Koutoukou MAGA", "icon" => "fa-hospital", "logo" => "assets/img/partner/cnhu.png"],
                 ["sigle" => "CHIC", "nom" => "Centre Hospitalier International de Calavi", "icon" => "fa-hospital", "url" => "https://chichopital.bj/"],
@@ -780,7 +780,7 @@ include_once 'function/mail.php';
             );
             ?>
             <p class="sb-partner-eyebrow">Ils nous font confiance</p>
-            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-4 justify-content-center sb-partner-grid">
+            <div class="row row-cols-2 row-cols-md-4 row-cols-lg-4 g-4 justify-content-center sb-partner-grid">
                 <?php foreach ($partenaires as $p) {
                     $tag = !empty($p['url']) ? 'a' : 'article';
                     $attrs = !empty($p['url']) ? ' href="' . $p['url'] . '" target="_blank" rel="noopener" title="Visiter le site : ' . $p['nom'] . '"' : '';
